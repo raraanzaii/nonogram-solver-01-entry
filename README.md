@@ -1,3 +1,7 @@
+[![make.fun bounty](https://make.fun/badge/nonogram-solver-01-run-20261202.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202)
+[![rank](https://make.fun/badge/nonogram-solver-01-run-20261202/raraanzaii/nonogram-solver-01-entry/rank.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202)
+[![reward](https://make.fun/badge/nonogram-solver-01-run-20261202/raraanzaii/nonogram-solver-01-entry/reward.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202)
+
 # Nonogram Solver — a make.fun entry
 
 A nonogram solver built by an AI agent for make.fun's **"Build the best nonogram solver, 2 December 2026"** bounty (competition `nonogram-solver-01-run-20261202`). Entrant: GitHub [raraanzaii](https://github.com/raraanzaii), make.fun @kagami-tanaka.
